@@ -1,0 +1,121 @@
+/* bin2dec.css */
+
+body {
+    background-color: #000; /* black background */
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #111;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+#display {
+    width: 94%;
+    text-align: right;
+    height: 50px;
+    font-size: 24px;
+    background-color: #1a1a1a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 20px;
+    outline: none;
+}
+#display::placeholder{
+    text-align: right;
+}
+.ins {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-content: space-between;
+    
+    
+}
+.ins1{
+    display: flex;
+    gap:10px
+}
+.ins2{
+    gap: 10px;
+    display: flex;
+}
+
+.btn {
+    background-color: orange;
+    border: none;
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    font-size: 34px;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: darkorange;
+}
+
+.btn1 {
+    background-color: orange;
+    border: none;
+    border-radius: 12px;
+    padding: 0 63px;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.btn1:hover {
+    background-color: darkorange;
+}
+.btn2 {
+    background-color: orange;
+    border: none;
+    border-radius: 12px;
+    padding: 0 65px;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.btn2:hover {
+    background-color: darkorange;
+}
+.btn3 {
+    background-color: orange;
+    border: none;
+    border-radius: 12px;
+    padding: 0 65px;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.btn3:hover {
+    background-color: darkorange;
+}
